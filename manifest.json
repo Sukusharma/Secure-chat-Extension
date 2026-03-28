@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "SecureChat",
+  "version": "1.0.0",
+  "description": "AES-256-GCM encryption for WhatsApp Web",
+  "permissions": ["storage"],
+  "host_permissions": ["https://web.whatsapp.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://web.whatsapp.com/*"],
+      "js": ["dist/content/content.js"]
+    }
+  ]
+}
